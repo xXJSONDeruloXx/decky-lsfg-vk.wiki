@@ -1,5 +1,3 @@
-# Copy any of the following to clipboard, and paste into your game's properties > launch commands
-
 ## Standard LSFG Launch Command (Recommended)
 
 Uses your plugin configuration settings:
